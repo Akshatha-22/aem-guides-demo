@@ -1,0 +1,10 @@
+{
+  "jcr:primaryType": "nt:unstructured",
+  "products": {
+    "jcr:primaryType": "nt:unstructured",
+    "laptop":         { "jcr:primaryType": "nt:unstructured", "productId": "P001", "productName": "Laptop", "productPrice": 999.0 },
+    "phone":          { "jcr:primaryType": "nt:unstructured", "productId": "P002", "productName": "Phone",  "productPrice": 599.0 },
+    "broken-product": { "jcr:primaryType": "nt:unstructured", "productName": "Broken", "productPrice": 0.0 }
+  },
+  "empty-products": { "jcr:primaryType": "nt:unstructured" }
+}
