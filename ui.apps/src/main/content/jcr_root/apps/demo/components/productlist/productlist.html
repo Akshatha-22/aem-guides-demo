@@ -1,0 +1,6 @@
+<sly data-sly-use.list="com.adobe.aem.guides.demo.core.models.ProductListModel">
+    <ul data-sly-list.p="${list.products}">
+        <li>${p.productName} - ${p.productPrice}</li>
+    </ul>
+    <p data-sly-test="${!list.products}">No products found. Set the Product Root Path in the dialog.</p>
+</sly>
