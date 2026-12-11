@@ -1,0 +1,20 @@
+{
+  "iphone-17-pro": {
+    "jcr:primaryType": "nt:unstructured",
+    "productId": "PROD101",
+    "productName": "iPhone 17 Pro",
+    "productPrice": 129999,
+    "productDescription": "Flagship smartphone",
+    "productCategory": "Smartphones",
+    "productImage": "/content/dam/ecommerce/images/iphone-17-pro.png"
+  },
+  "empty-product": {
+    "jcr:primaryType": "nt:unstructured"
+  },
+  "bad-price": {
+    "jcr:primaryType": "nt:unstructured",
+    "productId": "PROD999",
+    "productName": "Broken",
+    "productPrice": "not-a-number"
+  }
+}
